@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+form{
+    border: 1px solid;
+    width: 30rem;
+    background-color: grey;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+h1{
+    text-align: center;
+   margin-bottom: 2rem;
+   text-decoration: underline;
+}
+.formgroup{
+    display: flex;
+    margin-bottom: 10px;
+}
+.formgroup input,textarea{
+    flex: 1;
+    padding: 2px;
+}
+.formgroup label{
+    width: 100px;
+}
+.buttons{
+    text-align: center;
+    margin-top: 1rem;
+}
+input submit,reset{
+    padding: 5px 10px;
+    margin: 0 5px;
+}
+.gender{
+    align-items: center;
+    gap: 10px;
+    /* display:  */
+}
